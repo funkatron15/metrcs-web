@@ -117,6 +117,28 @@ export default function Home() {
     <p className="mx-auto mt-8 max-w-2xl text-lg leading-8 text-zinc-400 sm:text-xl">
       Designed with the precision of a pro tool and the respect for athlete intelligence.
     </p>
+    <div className="mt-12 flex flex-col items-center gap-4">
+  <p className="text-sm tracking-wide text-zinc-400">
+    Now available on the App Store
+  </p>
+
+  <a
+    href="https://apps.apple.com/app/metrcs/id6816960942"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="transition-opacity hover:opacity-80"
+  >
+    <img
+      src="/app-store-badge.svg"
+      alt="Download on the App Store"
+      className="h-12 w-auto"
+    />
+  </a>
+
+  <p className="text-sm text-zinc-500">
+    14-day free trial. No subscription required to start.
+  </p>
+</div>
   </div>
 </section>
 
